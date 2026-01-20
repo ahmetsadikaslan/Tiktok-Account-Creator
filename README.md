@@ -2,6 +2,8 @@
 Tiktok Account Creator, TikTok hesap oluşturma sürecini test etmek ve otomasyon mantığını öğrenmek amacıyla geliştirilmiş basit bir araçtır. Program test aşaması ile gerekli alanları kontrol eder, ardından ana çalıştırma moduna geçer. Eğitim ve deneme amaçlıdır, kötüye kullanım hedeflemez.
 
 
+İndirme linki : https://drive.google.com/file/d/1dXUC-i8-uo6mGHn6jmxeqUfNkNqRaIRh/view?usp=sharing
+
 
 1) Programı çalıştırmak için öncelikle "WOREX.exe" dosyasını açın.
 
